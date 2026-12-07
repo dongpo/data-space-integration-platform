@@ -1,0 +1,16 @@
+[Unit]
+Description=Authenticated multi-consumer DSP callback gateway
+After=network-online.target docker.service
+[Service]
+User=tmsedc
+Group=tmsedc
+WorkingDirectory=/opt/tms-edc
+ExecStart=/usr/bin/python3 -u demo/gateway.py
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/tms-edc/logs
+[Install]
+WantedBy=multi-user.target

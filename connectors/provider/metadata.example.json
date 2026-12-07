@@ -1,0 +1,46 @@
+{
+  "title": "TMS 交通事件（本機示範資料）",
+  "description": "示範 Provider 提供的 TMS 格式事件，用於驗證 metadata 審核、合約與交換。資料為虛構，不可作為即時路況依據。",
+  "version": "1.0.0",
+  "publisher": "TMS demo Provider",
+  "contact": "請向中介平台管理者取得提供者聯絡方式",
+  "license": "僅供本平台測試與展示，不作為交通決策依據。",
+  "update_frequency": "手動更新",
+  "spatial_coverage": "虛構示範道路，不代表實際地理範圍",
+  "temporal_coverage": "2026-11-29 示範快照",
+  "data_mode": "synthetic",
+  "keywords": [
+    "TMS",
+    "交通事件",
+    "示範"
+  ],
+  "schema": {
+    "type": "array",
+    "fields": [
+      {
+        "name": "TMSEventID",
+        "type": "string",
+        "required": true,
+        "description": "事件識別碼"
+      },
+      {
+        "name": "RoadName",
+        "type": "string",
+        "required": true,
+        "description": "道路名稱"
+      },
+      {
+        "name": "EventType",
+        "type": "string",
+        "required": true,
+        "description": "事件類型"
+      },
+      {
+        "name": "HappenedTime",
+        "type": "string",
+        "required": true,
+        "description": "事件發生時間字串"
+      }
+    ]
+  }
+}

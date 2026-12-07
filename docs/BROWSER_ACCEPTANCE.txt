@@ -1,0 +1,24 @@
+2026-12-07 瀏覽器實測結果
+Provider #100049，Consumer #100060；未改介面、未重新註冊。
+重要限制：Provider 頁面沒有 metadata 提交／上架按鈕；依頁面說明使用 provider.py submit-metadata 提交新 metadata #13。其後所有 metadata 發布、Consumer 申請、Provider 確認、中介層核准、終止與新合約核准均以 Chrome 頁面實際點擊完成，未用 API 代替。
+首次：申請 #20 → 合約 #100074 → fetch 成功30筆、MATCHED、來源SHA一致 → 瀏覽器終止 → pull HTTP 403、fetch expired or revoked。
+再次：申請 #21 → 合約 #100075 → fetch 成功30筆、MATCHED、來源SHA一致；舊合約下載權杖仍HTTP403。
+新合約 #100075 保留有效；既有 #100071、#100073 未動。兩端仍是同一台 Mac mini 的實際安裝，經 gcloud relay 交換。
+16張原始截圖依檔名前綴排序，包括按鈕操作前與結果；證據中的 UTC 時間與台灣時間相差8小時。
+01 Provider頁面（無上架按鈕）
+02 metadata審核理由及發布按鈕
+03 metadata發布成功
+04 Consumer申請表
+05 Consumer申請已送出
+06 Provider確認按鈕
+07 Provider已確認
+08 中介層核准按鈕
+09 第一份合約已核准
+10 終止按鈕與原因
+11 合約已終止
+12 新申請已送出
+13 新申請Provider已確認
+14 新合約已核准全頁
+15 新合約核准細節
+16 新合約有效／舊合約已終止
+本包不含密碼、私鑰、Cookie或下載權杖。

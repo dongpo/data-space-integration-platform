@@ -1,0 +1,123 @@
+local Connector 完整示範與角色操作
+驗收：2026-12-07，台灣時間
+
+本次使用既有 Mac mini Provider #100049 與 Consumer #100060，未重新註冊，未改介面或 Connector 程式。
+使用各角色登入的資料空間工作平台 API 完成審核與合約操作，並用實際 Connector CLI 取用資料；本次並未逐頁操作瀏覽器。以下列出對應網頁操作供使用者重現。
+兩份 Connector 安裝在同一台 Mac mini，經 gcloud HTTPS relay 交換；不代表兩台實體電腦驗收。
+
+一、角色與本次編號
+Provider：local-provider-100049，機器 #100049。
+Consumer：local-consumer-100060，機器 #100060。
+中介層：demo-admin。
+登入網址：https://workbench.104.199.194.198.sslip.io/
+登入後選 local Connector 示範，再選角色頁。切換頁面不會切換登入身分；換角色須登出再登入，或使用不同瀏覽器設定檔。
+密碼請使用已私下交付的帳密檔，不包含在本說明中。
+
+本次 metadata #12，TMS API｜local Provider 100049；版本 1.0.2-e2e-1796654291。
+首次申請 #18 → 合約 #100072（已終止）。
+重新申請 #19 → 合約 #100073（本次完成時有效，保留供後續 demo）。
+原 metadata #11、原合約 #100071 保留，未終止。
+
+二、已實際驗證的結果
+Provider、Consumer identity 均通過並對應正確機器。
+Provider TMS API：HTTP 200、30 筆、17866 bytes、metadata_check=PASS。
+metadata #12 待審時 Consumer 目錄不可見；中介層發布後可見。
+兩次申請皆驗證：未經 Provider 確認，中介層核准會被拒絕。
+兩次正式審核紀錄皆依序有 Consumer → Provider → intermediary，以及各自正確的登入帳號。
+#100072 fetch 與 pull 成功，audit=MATCHED；Provider 來源與 Consumer 收件 SHA256 一致。
+終止 #100072 後 pull=HTTP 403，fetch 舊合約=expired or revoked。
+#100073 fetch 與 pull 成功，30 筆、audit=MATCHED；來源與收件 SHA256 一致。
+新合約成功後，重用 #100072 舊下載權杖仍為 HTTP 403。
+
+觀察到一項操作時序：首次核准後立即 fetch 回報 Approved product is not in the provider catalog。Provider 每約三秒同步合約；同步完成後重試通過。這不是重新註冊的理由。手動 demo 應等 Provider 終端機顯示 Published approved TMS contract 合約編號，再下載。
+
+三、開始前：雙方服務保持運行
+目前兩端既有程序已運行，本次沒有停止。不要重複 start，以免連接埠衝突。
+如果下次從關閉狀態開始：
+
+Provider 終端機：
+cd ~/Downloads/provider-connector
+export SSL_CERT_FILE="$PWD/cacert.pem"
+python3 provider.py identity
+python3 provider.py start
+
+Consumer 終端機：
+cd ~/Downloads/consumer-connector
+export SSL_CERT_FILE="$PWD/cacert.pem"
+python3 connector.py identity
+python3 connector.py start
+
+後續命令另開終端機，進入對應資料夾並設定 SSL_CERT_FILE。不要關掉 start 視窗。
+
+四、Provider：準備來源並提交商品描述
+source.json 指向 TMS API，認證留在 Provider 本機；不交給 Consumer。
+metadata 的 data_mode 必須是 live；商品描述與欄位須符合來源內容。
+既有商品已發布就不必每次重送。如果要重演待審上架流程，複製 metadata.json 成新的描述檔，更新 version，保留原設定。
+
+python3 provider.py test-source --metadata metadata.json
+python3 provider.py submit-metadata --file metadata.json
+python3 provider.py submissions
+
+注意：本次為避免覆蓋既有 metadata.json，使用單獨的 metadata-demo.json 並透過 --file 絕對路徑提交。該檔保存在本操作說明旁；若要再次上架新版本，先修改 version。原樣重送既有版本可能回傳原紀錄，不是新待審項目。
+「上架」提交的是商品 metadata；資料本體在取用時由 TMS API 經 Provider 傳送。
+
+五、中介層：審核上架
+以 demo-admin 登入 → local Connector 示範 → 中介層｜身分、合約與稽核。
+點「進入中介層管理：Connector 接入與授權」。
+在「資料商品 metadata 審核」找到 Provider #100049 的新版本，檢查來源模式、描述、欄位與使用條件。
+填「審核理由」，按「核准並發布到目錄」。
+發布不代表任何 Consumer 已取得合約。
+
+六、Consumer：查詢目錄與申請合約
+以 local-consumer-100060 登入 → local Connector 示範 → Consumer｜資料使用者。
+在「Consumer｜申請資料合約」選 metadata #12，填用途、七天期限，按「提出合約申請」。
+或者在本機執行以下命令，兩種方式擇一：
+
+python3 connector.py catalog --id 12
+python3 connector.py request-contract --metadata 12 --purpose "local Connector demo" --days 7
+python3 connector.py requests
+
+pending 代表等待 Provider 確認，此時沒有可用合約。重送仍有效的同商品申請可能回傳原紀錄；要重演新合約流程，須先終止該商品原合約或使用新 metadata 版本。
+
+七、Provider：確認申請
+以 local-provider-100049 登入 → local Connector 示範 → Provider｜資料提供者。
+在「Provider｜合約申請確認」找到 Consumer #100060 的對應申請。
+檢查 metadata 編號、用途與天數，填「審核意見」，選「確認提供資料」，按「提交 Provider 確認」。
+confirmed 代表等待中介層核准，Provider 確認不是最終授權。
+
+八、中介層：核准合約
+以 demo-admin 登入 → local Connector 示範 → 中介層｜身分、合約與稽核。
+在「中介層｜合約審核與終止」找到同一申請，填意見，選「核准合約」，按「提交中介層核准」。
+核准後讀取 contract_id；機器編號、metadata 編號、申請編號都不能拿來取代合約編號。
+等待 Provider 終端機顯示 Published approved TMS contract 加上該合約編號。
+
+九、Consumer：取得資料
+目前可使用保留的 #100073：
+
+cd ~/Downloads/consumer-connector
+export SSL_CERT_FILE="$PWD/cacert.pem"
+python3 connector.py requests
+python3 connector.py fetch --contract 100073
+python3 connector.py pull
+
+預期 status=PASS、audit=MATCHED，record_count 大於零。筆數依來源變動，不保證永遠30筆。
+資料與 receipt 保存在 received/。本次新合約資料檔為 received/af03fbb3-afe8-4892-8dbb-2ceaa3d5b3b2.json。
+
+十、中介層終止，Consumer 驗證拒絕
+若要自己重演，選定要終止的本次合約，填「終止原因」，按「終止合約 #編號」。
+本次 #100072 已終止；目前 Consumer 的 pull 指向新合約 #100073，不能用目前的 pull 來測舊合約。
+可以直接驗證已終止的舊合約：
+python3 connector.py fetch --contract 100072
+預期 expired or revoked。
+若你終止目前 #100073，再執行 pull 才應回應 HTTP 403。
+已下載到本機的檔案不會被遠端刪除。
+
+十一、重新授權
+終止後，Consumer 重新提出申請 → Provider 確認 → 中介層核准，產生新的 contract_id。
+等 Provider 同步發布該合約後，執行：
+python3 connector.py fetch --contract 新合約編號
+python3 connector.py pull
+舊合約不會復活，必須先用 fetch 建立新合約授權。
+
+證據：同資料夾 evidence.json、first_fetch-receipt.json、renewed_fetch-receipt.json。
+私人舊下載權杖僅存 private/，不要公開該資料夾。

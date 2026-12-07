@@ -1,0 +1,12 @@
+{$PLATFORM_DOMAIN} {
+    reverse_proxy 127.0.0.1:8082
+}
+{$GATEWAY_DOMAIN} {
+    @allowed path /auth/token.php /integration/index.php /relay/* /provider/protocol/* /providers/* /provider-callback/* /data/public
+    handle @allowed {
+        reverse_proxy 127.0.0.1:8083
+    }
+    handle {
+        respond "Not found" 404
+    }
+}

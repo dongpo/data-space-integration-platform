@@ -1,0 +1,8 @@
+[
+  {
+    "TMSEventID": "LOCAL-PROVIDER-DEMO-001",
+    "RoadName": "虛構示範道路（非即時交通資料）",
+    "EventType": "示範事件",
+    "HappenedTime": "2026-11-29T00:00:00"
+  }
+]

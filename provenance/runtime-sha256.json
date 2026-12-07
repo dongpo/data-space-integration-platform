@@ -1,0 +1,7 @@
+{
+  "provider/provider-control.jar": "136285d9c14f925d312e74e0c258d7cbfcaa45ecc32b2630ee02e0784aaa9944",
+  "provider/provider-data.jar": "28673ec87114f185ef05c418a06bc653e7f1aa8333f47c6f78394456088ce7c4",
+  "consumer/consumer.jar": "42ff327e0f33847830cabd8c29fe17840f409cb9f5c8e3bc3a7494246a84c89e",
+  "cloud/control-plane/control-plane-0.1.0.jar": "a6da5111c59137c2fe36087a88bc1768f0461805dce8ae6dd1f09f407485f232",
+  "cloud/data-plane/data-plane-0.1.0.jar": "9513711b3fac5ed59ae3e094abb58e89051f8cec786e46fe6822244344b6aaa7"
+}

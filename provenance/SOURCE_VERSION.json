@@ -1,0 +1,29 @@
+{
+  "snapshot_date": "2026-12-07",
+  "repository": "https://github.com/dongpo/data-space-integration-platform",
+  "upstream_repository": "https://github.com/dongpo/data-spaces-connectors",
+  "upstream_commit": "a2a15a4ca633c7646db1298d5e9290448d86afd7",
+  "upstream_export": {
+    "date": "2026-11-20",
+    "sha256": "b51ece484bdfd3a148029d86e067519d5c7f3df50aee5491b94084e193575afd"
+  },
+  "original_ttc_upstream_commit": null,
+  "original_ttc_upstream_note": "Original TTC handover has no independently verified upstream Git commit; do not treat the integration repository commit as the original TTC source version.",
+  "cloud_source_root": "/opt/tms-edc",
+  "cloud_export_method": "Read-only allowlisted file export; no restart, database write or service change",
+  "connector_release": "connector-v2026.11.29-three-role-preview",
+  "runtime_bundle_sha256": "581211297028ef62bf10788ca089279d28fffdc49b14140c8661416c2d342277",
+  "missing_java_sources": [
+    "SecretBootstrapExtension.java",
+    "TtcClient.java",
+    "TtcDataPlaneExtension.java",
+    "parent Maven pom/build settings"
+  ],
+  "original_services_unchanged": true,
+  "schema_export": {
+    "path": "middleware/schema-current.sql",
+    "data_rows_included": false,
+    "auto_increment_counters_normalized": true,
+    "sha256": "2881fa43ece9515969d092900ee0e49182d838370914fa34b5fbed4d32a3037e"
+  }
+}

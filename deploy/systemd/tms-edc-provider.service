@@ -1,0 +1,18 @@
+[Unit]
+Description=Native Eclipse EDC TMS provider demo
+After=network-online.target docker.service
+Wants=network-online.target
+[Service]
+User=tmsedc
+Group=tmsedc
+WorkingDirectory=/opt/tms-edc
+ExecStart=/usr/bin/java -Xms64m -Xmx384m -Dedc.fs.config=config/provider.properties -jar control-plane/target/control-plane-0.1.0.jar
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/tms-edc/logs
+[Install]
+WantedBy=multi-user.target

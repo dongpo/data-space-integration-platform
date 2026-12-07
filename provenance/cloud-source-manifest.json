@@ -1,0 +1,932 @@
+[
+  {
+    "path": "demo/catalog.html",
+    "deployed_sha256": "1fc41dca3709558675caa61a9c927f41b3c49ec1c8d01a24fbc82d9e42054987",
+    "repository_sha256": "1fc41dca3709558675caa61a9c927f41b3c49ec1c8d01a24fbc82d9e42054987",
+    "redacted": false
+  },
+  {
+    "path": "demo/gateway.py",
+    "deployed_sha256": "5e11edd9d39a0112e546cfbe787316fd9f95b88974c9082cedbb41e19f4d5f1b",
+    "repository_sha256": "5e11edd9d39a0112e546cfbe787316fd9f95b88974c9082cedbb41e19f4d5f1b",
+    "redacted": false
+  },
+  {
+    "path": "demo/consumer_admin.py",
+    "deployed_sha256": "014fd54f531cda4f1dd22dd342c672fc120ea4416d0e2730b8befc30236f94e4",
+    "repository_sha256": "014fd54f531cda4f1dd22dd342c672fc120ea4416d0e2730b8befc30236f94e4",
+    "redacted": false
+  },
+  {
+    "path": "demo/role_auth.py",
+    "deployed_sha256": "9d05d0988a6e94854c2b9cc058df6a4626b5fbfffca2d75068703413b07c017e",
+    "repository_sha256": "9d05d0988a6e94854c2b9cc058df6a4626b5fbfffca2d75068703413b07c017e",
+    "redacted": false
+  },
+  {
+    "path": "demo/workbench.html",
+    "deployed_sha256": "5e1ec30093dccc1cfcacccb187932b3e968c515f1b8a7ab8cd873ed89d24fea9",
+    "repository_sha256": "5e1ec30093dccc1cfcacccb187932b3e968c515f1b8a7ab8cd873ed89d24fea9",
+    "redacted": false
+  },
+  {
+    "path": "demo/workbench.py",
+    "deployed_sha256": "8d5c53e018d957fa64f9a72070161a6f0fcce4ef4c76c9b58e622b019b18642d",
+    "repository_sha256": "8d5c53e018d957fa64f9a72070161a6f0fcce4ef4c76c9b58e622b019b18642d",
+    "redacted": false
+  },
+  {
+    "path": "demo/metadata.php",
+    "deployed_sha256": "ddc49ce8106cc7d9ca9674d898f1ec2eda5f0e228ab2c109aa78b310bbd9ae36",
+    "repository_sha256": "ddc49ce8106cc7d9ca9674d898f1ec2eda5f0e228ab2c109aa78b310bbd9ae36",
+    "redacted": false
+  },
+  {
+    "path": "demo/consumer-admin.html",
+    "deployed_sha256": "9032a1e7c06580abe1ef6e92b9b0893671aaa485abb355f2412932b44f0811ff",
+    "repository_sha256": "9032a1e7c06580abe1ef6e92b9b0893671aaa485abb355f2412932b44f0811ff",
+    "redacted": false
+  },
+  {
+    "path": "demo/consumer_admin.php",
+    "deployed_sha256": "9b9010549622d6f4abeff240fc9a411b14e0984494a5db247709e4d21ff433b2",
+    "repository_sha256": "9b9010549622d6f4abeff240fc9a411b14e0984494a5db247709e4d21ff433b2",
+    "redacted": false
+  },
+  {
+    "path": "scripts/test_live_tms_exchange.py",
+    "deployed_sha256": "b211b964f872366fcce13e851bdc30c274dba10ee709558fb644be134f614d90",
+    "repository_sha256": "b211b964f872366fcce13e851bdc30c274dba10ee709558fb644be134f614d90",
+    "redacted": false
+  },
+  {
+    "path": "scripts/cloud-middleware-start.sh",
+    "deployed_sha256": "33656a042d64ee11fcbbbea7b6d79aff5567422a372dbd8e3eae4cd3a39db8f9",
+    "repository_sha256": "33656a042d64ee11fcbbbea7b6d79aff5567422a372dbd8e3eae4cd3a39db8f9",
+    "redacted": false
+  },
+  {
+    "path": "scripts/live_walkthrough.py",
+    "deployed_sha256": "72b27ba58e51d28bea37643411099f9edb9f83cd20a0aaf07fdfd42d0c5e1303",
+    "repository_sha256": "72b27ba58e51d28bea37643411099f9edb9f83cd20a0aaf07fdfd42d0c5e1303",
+    "redacted": false
+  },
+  {
+    "path": "scripts/verify_lifecycle_cloud.py",
+    "deployed_sha256": "dac85a7bd968e8a18cdbecf69016f74751fd3d21bb40e9d04c319e7ba482961c",
+    "repository_sha256": "dac85a7bd968e8a18cdbecf69016f74751fd3d21bb40e9d04c319e7ba482961c",
+    "redacted": false
+  },
+  {
+    "path": "scripts/start-dataplane.sh",
+    "deployed_sha256": "c40b9c6cd7c527fedb07380ab6de5b394edecdc0516f1049e2d02cdfed147cc7",
+    "repository_sha256": "c40b9c6cd7c527fedb07380ab6de5b394edecdc0516f1049e2d02cdfed147cc7",
+    "redacted": false
+  },
+  {
+    "path": "scripts/start-demo.sh",
+    "deployed_sha256": "11e47e2d58a62c8e836e89ecbb5d02a0404e252cf24befb3b68bbafe83164292",
+    "repository_sha256": "11e47e2d58a62c8e836e89ecbb5d02a0404e252cf24befb3b68bbafe83164292",
+    "redacted": false
+  },
+  {
+    "path": "scripts/test_edc_exchange.py",
+    "deployed_sha256": "794532d43fad0b3696ed27537f08b16002e52ed65c6eec2689f5304f1a6e49d6",
+    "repository_sha256": "794532d43fad0b3696ed27537f08b16002e52ed65c6eec2689f5304f1a6e49d6",
+    "redacted": false
+  },
+  {
+    "path": "scripts/extract_schema.py",
+    "deployed_sha256": "ff93c82b408217616dbb70cd295c6b9bdc5a23f84b46c4f2ceb434e90565b165",
+    "repository_sha256": "ff93c82b408217616dbb70cd295c6b9bdc5a23f84b46c4f2ceb434e90565b165",
+    "redacted": false
+  },
+  {
+    "path": "scripts/prepare_middleware.py",
+    "deployed_sha256": "50d6b62429fa036baf6843c7cf9fc9c43e45b731c54fc7b1540a6959fad0d0b8",
+    "repository_sha256": "50d6b62429fa036baf6843c7cf9fc9c43e45b731c54fc7b1540a6959fad0d0b8",
+    "redacted": false
+  },
+  {
+    "path": "scripts/ttc_test_client.py",
+    "deployed_sha256": "d759ccbee520154a8b4e1ef055c8a6e543d2f1454c903f42bd8f6eb6750724c1",
+    "repository_sha256": "d759ccbee520154a8b4e1ef055c8a6e543d2f1454c903f42bd8f6eb6750724c1",
+    "redacted": false
+  },
+  {
+    "path": "scripts/test_ttc_exchange.py",
+    "deployed_sha256": "692aafb286fc60f41d3495741603e7e40f2d739c92ec07785ee0d2a938f10dd9",
+    "repository_sha256": "692aafb286fc60f41d3495741603e7e40f2d739c92ec07785ee0d2a938f10dd9",
+    "redacted": false
+  },
+  {
+    "path": "scripts/configure-ttc-demo.py",
+    "deployed_sha256": "08e3447e09320ec18062671c0de072cfeaf2cbb42f4396dd424a6205a430e27d",
+    "repository_sha256": "08e3447e09320ec18062671c0de072cfeaf2cbb42f4396dd424a6205a430e27d",
+    "redacted": false
+  },
+  {
+    "path": "scripts/demo_status.py",
+    "deployed_sha256": "8711d537dea8ab137764642691654831e6cf8d506915197bfcb4aee51eac1e7d",
+    "repository_sha256": "8711d537dea8ab137764642691654831e6cf8d506915197bfcb4aee51eac1e7d",
+    "redacted": false
+  },
+  {
+    "path": "config/dataplane.properties",
+    "deployed_sha256": "61badc00ad0b08b61295f60b8ee56e10f93651a8f28990a887f6419df5a436a7",
+    "repository_sha256": "61badc00ad0b08b61295f60b8ee56e10f93651a8f28990a887f6419df5a436a7",
+    "redacted": false
+  },
+  {
+    "path": "config/provider.properties",
+    "deployed_sha256": "03c48be8c7f155eb5ae3e0cbf9cc273c91fd5693de4e7256da0c040f1dc0c774",
+    "repository_sha256": "711857c0414145cc1c7f43dd0dcb5a8dddb084461576f162859c7671f9e4c53c",
+    "redacted": true
+  },
+  {
+    "path": "config/consumer.properties",
+    "deployed_sha256": "224eac968f1af36a0a52f8d78eafead20e07b806a42395b5f58a1c269b4a787e",
+    "repository_sha256": "d77f25f1f6b3cc04d0d5ad12a0f01a45f7a6d48d0ab4cb96e1e08fd1e2e2425c",
+    "redacted": true
+  },
+  {
+    "path": "ttc-policy-extension/src/main/java/tw/geomni/tms/TtcPolicyExtension.java",
+    "deployed_sha256": "de64255e8584849a980e6f447f865b2fa4ae17ed3041e8cfbca0559af8826652",
+    "repository_sha256": "de64255e8584849a980e6f447f865b2fa4ae17ed3041e8cfbca0559af8826652",
+    "redacted": false
+  },
+  {
+    "path": "middleware/seed-test.php",
+    "deployed_sha256": "40729d848498e94d48831d1597682d0afb18b43bc1bd8ad48f0c9b1e8245a80f",
+    "repository_sha256": "40729d848498e94d48831d1597682d0afb18b43bc1bd8ad48f0c9b1e8245a80f",
+    "redacted": false
+  },
+  {
+    "path": "middleware/patch-manifest.json",
+    "deployed_sha256": "a27c8418173f647ad5b185fdd7d8e7dccc1e93eea6c1c414b6efea90cb454789",
+    "repository_sha256": "a27c8418173f647ad5b185fdd7d8e7dccc1e93eea6c1c414b6efea90cb454789",
+    "redacted": false
+  },
+  {
+    "path": "middleware/schema-only.sql",
+    "deployed_sha256": "10507d63466bdc737750c23cbbd01d6764d49c4690d88b4b7b79ae3c61c2e274",
+    "repository_sha256": "10507d63466bdc737750c23cbbd01d6764d49c4690d88b4b7b79ae3c61c2e274",
+    "redacted": false
+  },
+  {
+    "path": "middleware/edc-schema.sql",
+    "deployed_sha256": "f2857b708d17cb8470d1f425e4bcf2b8e1bc22efb1743f926b982258a4fa7e5a",
+    "repository_sha256": "f2857b708d17cb8470d1f425e4bcf2b8e1bc22efb1743f926b982258a4fa7e5a",
+    "redacted": false
+  },
+  {
+    "path": "middleware/.dockerignore",
+    "deployed_sha256": "1708fa1142d246755f235faf70deba48627244d2801addd91acda96a13c399fc",
+    "repository_sha256": "1708fa1142d246755f235faf70deba48627244d2801addd91acda96a13c399fc",
+    "redacted": false
+  },
+  {
+    "path": "middleware/Dockerfile",
+    "deployed_sha256": "2648c872e9209478fee102426836012857654a2e3212a5a2f2e4658819275fa6",
+    "repository_sha256": "2648c872e9209478fee102426836012857654a2e3212a5a2f2e4658819275fa6",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/my_products.php",
+    "deployed_sha256": "359f359a1eb94b5ee48f47ae9045dbefd8d2e590737f94a20ab5b5f262ca8ccf",
+    "repository_sha256": "359f359a1eb94b5ee48f47ae9045dbefd8d2e590737f94a20ab5b5f262ca8ccf",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/DataDeclaration.php",
+    "deployed_sha256": "db42825fc1263ce0b3eebba385af0da38648f644e58d8c1e132ef5c3a958b177",
+    "repository_sha256": "db42825fc1263ce0b3eebba385af0da38648f644e58d8c1e132ef5c3a958b177",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/about.php",
+    "deployed_sha256": "7acf1e56cae3939ab0970bc79adfe3dbded1d37a6710e25bf72b0fc94f254469",
+    "repository_sha256": "7acf1e56cae3939ab0970bc79adfe3dbded1d37a6710e25bf72b0fc94f254469",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/header.php",
+    "deployed_sha256": "049aee131be14fdbe5604a8597e92af3a774ce1dab4e0018d697d71d9667ffde",
+    "repository_sha256": "049aee131be14fdbe5604a8597e92af3a774ce1dab4e0018d697d71d9667ffde",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/news-detail.php",
+    "deployed_sha256": "00674a88bdb489cb002f064852fefee4cbd9fbca25418d916a4ae4295a67ec89",
+    "repository_sha256": "00674a88bdb489cb002f064852fefee4cbd9fbca25418d916a4ae4295a67ec89",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/newslist.php",
+    "deployed_sha256": "119ca768f7173c94a2a899c0feed45def76fd517c43f6cd9be83f7d496947d66",
+    "repository_sha256": "119ca768f7173c94a2a899c0feed45def76fd517c43f6cd9be83f7d496947d66",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/footer.php",
+    "deployed_sha256": "e3cdbfd2d420624d38052be7b1edb0562dc13644925bf584222b28782095d499",
+    "repository_sha256": "e3cdbfd2d420624d38052be7b1edb0562dc13644925bf584222b28782095d499",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/js.php",
+    "deployed_sha256": "30f47b775e11a0b3a26661cd4112bf59f1bb49c7b6b939c88efe658ef981a913",
+    "repository_sha256": "30f47b775e11a0b3a26661cd4112bf59f1bb49c7b6b939c88efe658ef981a913",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/partners.php",
+    "deployed_sha256": "f3a859c37887230a7427c3140868a8587a57872f033ab8799c24fda74706e9fb",
+    "repository_sha256": "f3a859c37887230a7427c3140868a8587a57872f033ab8799c24fda74706e9fb",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/headerlogin.php",
+    "deployed_sha256": "bec8ae0d5895d8aa5deb6d22226fce5b815361c337f9f9310950e94567640b27",
+    "repository_sha256": "bec8ae0d5895d8aa5deb6d22226fce5b815361c337f9f9310950e94567640b27",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/ajax.php",
+    "deployed_sha256": "1be2246ce1d4071e48c0effe5c0576147e0518cc719523adea2bc8f54c2b7cfe",
+    "repository_sha256": "1be2246ce1d4071e48c0effe5c0576147e0518cc719523adea2bc8f54c2b7cfe",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/login.php",
+    "deployed_sha256": "7222eb480723e617c5f461e60c207ca9921a5ae4fbf84d830f68b553c43555b0",
+    "repository_sha256": "7222eb480723e617c5f461e60c207ca9921a5ae4fbf84d830f68b553c43555b0",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/activate.php",
+    "deployed_sha256": "fa6155276f695a136433822f2add4b16e3bea4b460446ecaaca4f0f2a8bd241c",
+    "repository_sha256": "fa6155276f695a136433822f2add4b16e3bea4b460446ecaaca4f0f2a8bd241c",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/review_management.php",
+    "deployed_sha256": "e07327da900233103da9660c136ff3e152c30d14d7c4cd13212d6ab16909f12f",
+    "repository_sha256": "e07327da900233103da9660c136ff3e152c30d14d7c4cd13212d6ab16909f12f",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/index.php",
+    "deployed_sha256": "34901179abfa10bb9782188316ddd74f22f44a78a091f4a741460e7d6e95f66f",
+    "repository_sha256": "34901179abfa10bb9782188316ddd74f22f44a78a091f4a741460e7d6e95f66f",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/my_applications.php",
+    "deployed_sha256": "ced0e6e0c437421328773cc0134082d1b58e0ab1d17ca5f205ca3175d4aadcc0",
+    "repository_sha256": "ced0e6e0c437421328773cc0134082d1b58e0ab1d17ca5f205ca3175d4aadcc0",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/PrivacyPolicy.php",
+    "deployed_sha256": "250e1d2a23c940523d371a2480749cab55c7bf70fd46e4b24dbf0778bf025cce",
+    "repository_sha256": "250e1d2a23c940523d371a2480749cab55c7bf70fd46e4b24dbf0778bf025cce",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/seonew.php",
+    "deployed_sha256": "176c06fc9e42f276726f6e9d6792699f7fd288d5d5de445e926b50901af42a6f",
+    "repository_sha256": "176c06fc9e42f276726f6e9d6792699f7fd288d5d5de445e926b50901af42a6f",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/member.php",
+    "deployed_sha256": "27bce63cbd2af910bd7349d1184bc341f46e2e0101c6d81f9ee3baa6737c33a8",
+    "repository_sha256": "27bce63cbd2af910bd7349d1184bc341f46e2e0101c6d81f9ee3baa6737c33a8",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/.htaccess",
+    "deployed_sha256": "3326f78d922e4448d57f4b4ca85aa13b1b8a6461aae24613c7ae69fd6bc36eac",
+    "repository_sha256": "3326f78d922e4448d57f4b4ca85aa13b1b8a6461aae24613c7ae69fd6bc36eac",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/sub_accounts.php",
+    "deployed_sha256": "02d10846408add8d791d929f0a7f6b782d367631d4e6e7da901320ed98331988",
+    "repository_sha256": "02d10846408add8d791d929f0a7f6b782d367631d4e6e7da901320ed98331988",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/machine_accounts.php",
+    "deployed_sha256": "afd32a045d56f58570c9a0ac37f960136f59ac6dc574944c75ff361be232b336",
+    "repository_sha256": "afd32a045d56f58570c9a0ac37f960136f59ac6dc574944c75ff361be232b336",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/contact.php",
+    "deployed_sha256": "2bb978b4aea7a8698781b45df3d993903ee4c4f7b5d368db9bfd998338987ac7",
+    "repository_sha256": "2bb978b4aea7a8698781b45df3d993903ee4c4f7b5d368db9bfd998338987ac7",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/contracts.php",
+    "deployed_sha256": "5af65cb560470eac81a588eab72a826183517166af9d63ab2e2fc07af60b0300",
+    "repository_sha256": "5af65cb560470eac81a588eab72a826183517166af9d63ab2e2fc07af60b0300",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/subscriptions.php",
+    "deployed_sha256": "86d2efeed31dce7d0f97900f8212bfa80cacb5fc5ad3bacfe0d23bd36afc727b",
+    "repository_sha256": "86d2efeed31dce7d0f97900f8212bfa80cacb5fc5ad3bacfe0d23bd36afc727b",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/sidebar.php",
+    "deployed_sha256": "eb4e885e71c7dcf91176a6349c867247c6157972586d1aa079a8da2d2873a8a2",
+    "repository_sha256": "eb4e885e71c7dcf91176a6349c867247c6157972586d1aa079a8da2d2873a8a2",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/product_market.php",
+    "deployed_sha256": "29971223e04c09f341f4f61fcb6c6f660d6bda4a6e05d0f61bc8fcd857222fc2",
+    "repository_sha256": "29971223e04c09f341f4f61fcb6c6f660d6bda4a6e05d0f61bc8fcd857222fc2",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/logout.php",
+    "deployed_sha256": "3662a970ec6a5996023cdc172ddcb55e6b0720d4758c7ddb97a7d023232ab4c3",
+    "repository_sha256": "3662a970ec6a5996023cdc172ddcb55e6b0720d4758c7ddb97a7d023232ab4c3",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/Share.php",
+    "deployed_sha256": "03d7109b647375baf47021f804361e5ac1e81d91d9c31581d1e00589857b6548",
+    "repository_sha256": "03d7109b647375baf47021f804361e5ac1e81d91d9c31581d1e00589857b6548",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/InfoPrivacyPolicy.php",
+    "deployed_sha256": "96075fc12453d4d080601d90e9d8489be8acb75fdaefa32d41d374467db8bf96",
+    "repository_sha256": "96075fc12453d4d080601d90e9d8489be8acb75fdaefa32d41d374467db8bf96",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/catalog/index.php",
+    "deployed_sha256": "0c8dfa4af524a324aa916d2fec18151f96b8eacd499acac09d5a15b6a4c9878d",
+    "repository_sha256": "0c8dfa4af524a324aa916d2fec18151f96b8eacd499acac09d5a15b6a4c9878d",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/catalog/.htaccess",
+    "deployed_sha256": "4fa06291ea3c0747d64a9e948050efe535d4c8662ccc00f22f09db293c4a12c8",
+    "repository_sha256": "4fa06291ea3c0747d64a9e948050efe535d4c8662ccc00f22f09db293c4a12c8",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/policy/index.php",
+    "deployed_sha256": "1a6328db6efeaae895b0086b5168b69edc9ad2b724f5f512d7a10988cee3b5a0",
+    "repository_sha256": "1a6328db6efeaae895b0086b5168b69edc9ad2b724f5f512d7a10988cee3b5a0",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/policy/.htaccess",
+    "deployed_sha256": "df828bc4157e389dffea09b9c5e8c2ba12b320756a8e7962277ca47e4124c7ef",
+    "repository_sha256": "df828bc4157e389dffea09b9c5e8c2ba12b320756a8e7962277ca47e4124c7ef",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/connector/index.php",
+    "deployed_sha256": "944fd32e6ff7728348c51b52505e103e55e80de4e35b58124a46e46680d412a2",
+    "repository_sha256": "944fd32e6ff7728348c51b52505e103e55e80de4e35b58124a46e46680d412a2",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/connector/.htaccess",
+    "deployed_sha256": "0b9fae70d63455e9514f34cb1c28fd2dd4d91909e6371d97ffb7f16110d7a9e5",
+    "repository_sha256": "0b9fae70d63455e9514f34cb1c28fd2dd4d91909e6371d97ffb7f16110d7a9e5",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mail.php",
+    "deployed_sha256": "8ca3f0647b32c9a94403f11dbd417864267cd12790e8ce506f637def5ee680c5",
+    "repository_sha256": "88107b9b35d115e9455bd74a73aba3bde0e28e9bac7e2f02ec04111440a6db81",
+    "redacted": true
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/class.smtp.php",
+    "deployed_sha256": "3ad95d6b8de12537f11a65ba7bf2fac90fc6828ccdf66617d3b7c2959503a2c3",
+    "repository_sha256": "3ad95d6b8de12537f11a65ba7bf2fac90fc6828ccdf66617d3b7c2959503a2c3",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/class.phpmaileroauth.php",
+    "deployed_sha256": "d55de5d34c6e98543a4d92749dea7e6a2fe1277ddfb1446d0a8342de3aaac6df",
+    "repository_sha256": "d55de5d34c6e98543a4d92749dea7e6a2fe1277ddfb1446d0a8342de3aaac6df",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/sendmail.php",
+    "deployed_sha256": "2a63146455331092b1dc7d32f3feb417345b0fef6bd36a862c34f18a9d592004",
+    "repository_sha256": "2a63146455331092b1dc7d32f3feb417345b0fef6bd36a862c34f18a9d592004",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/class.pop3.php",
+    "deployed_sha256": "6eaf8aea233a133963905b661a2b7e42a8d8b3bf703dab0ed748b1b3508f75a9",
+    "repository_sha256": "6eaf8aea233a133963905b661a2b7e42a8d8b3bf703dab0ed748b1b3508f75a9",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/class.phpmaileroauthgoogle.php",
+    "deployed_sha256": "1fb35f4564c5d0f629b1fe5fca7389c84447176c6d5b852abeaa7eefa775fc34",
+    "repository_sha256": "1fb35f4564c5d0f629b1fe5fca7389c84447176c6d5b852abeaa7eefa775fc34",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/class.phpmailer.php",
+    "deployed_sha256": "7c360ee75605e1f141a459e8f15a06ec84e035701cdef3b22d7862f5e00f7673",
+    "repository_sha256": "7c360ee75605e1f141a459e8f15a06ec84e035701cdef3b22d7862f5e00f7673",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/phpmailer/mailer/PHPMailerAutoload.php",
+    "deployed_sha256": "20206f4831bdcf00d460c05b1360546a6de407fe50c5471aa0c2c1f6e495fa59",
+    "repository_sha256": "20206f4831bdcf00d460c05b1360546a6de407fe50c5471aa0c2c1f6e495fa59",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/participants/index.php",
+    "deployed_sha256": "7f144aac3e12b7e1b9fb1bc7731549f8660787b5b1e53f4269e3f16b31c18f01",
+    "repository_sha256": "7f144aac3e12b7e1b9fb1bc7731549f8660787b5b1e53f4269e3f16b31c18f01",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/participants/.htaccess",
+    "deployed_sha256": "ce31d241d900eaef6626da9614fecf6d0e029cc7823f8afc9692125d8c3dacb8",
+    "repository_sha256": "ce31d241d900eaef6626da9614fecf6d0e029cc7823f8afc9692125d8c3dacb8",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/contract/all.php",
+    "deployed_sha256": "9b6a353352c30929b53ad4f77d33c1c3664a50e35ed3e75c7d2e26ab3d51ac33",
+    "repository_sha256": "9b6a353352c30929b53ad4f77d33c1c3664a50e35ed3e75c7d2e26ab3d51ac33",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/contract/index.php",
+    "deployed_sha256": "fb2dcb14cabffab84ee7640d927875e14d976e8beb115b39de92b54e810f4e76",
+    "repository_sha256": "fb2dcb14cabffab84ee7640d927875e14d976e8beb115b39de92b54e810f4e76",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/contract/.htaccess",
+    "deployed_sha256": "fdb75346a426c629c22c0e77601dacd74c215f015e989d6b63ed9df0c11f3c86",
+    "repository_sha256": "fdb75346a426c629c22c0e77601dacd74c215f015e989d6b63ed9df0c11f3c86",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/_pageajax.php",
+    "deployed_sha256": "cbfdf5f2c095255e4f5bb4b6d018898b6a3feac66ff5abe411ce509a809ad157",
+    "repository_sha256": "cbfdf5f2c095255e4f5bb4b6d018898b6a3feac66ff5abe411ce509a809ad157",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/DataDeclaration.php",
+    "deployed_sha256": "a47ef1e1761a2eccc88937944c0e0d1956219f7019e7fc9fd30d3be1b554afb8",
+    "repository_sha256": "a47ef1e1761a2eccc88937944c0e0d1956219f7019e7fc9fd30d3be1b554afb8",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/constraints.php",
+    "deployed_sha256": "8593ae0b79c6ccd1beb48ffa0dbc59b55e65704c5eae7a4828e01f075a540be2",
+    "repository_sha256": "8593ae0b79c6ccd1beb48ffa0dbc59b55e65704c5eae7a4828e01f075a540be2",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/about.php",
+    "deployed_sha256": "d7f8ca2d38209663be469c63006682eb539d414f6aed064a84f7b25c2ed6ee75",
+    "repository_sha256": "d7f8ca2d38209663be469c63006682eb539d414f6aed064a84f7b25c2ed6ee75",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/indexseo.php",
+    "deployed_sha256": "6226efa60a0b2a1f9b831b7ba140c62534fc8bdc60c18ce25ecba9c766601a8c",
+    "repository_sha256": "6226efa60a0b2a1f9b831b7ba140c62534fc8bdc60c18ce25ecba9c766601a8c",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/newslist.php",
+    "deployed_sha256": "28dcbb81e521b6fe5ac3bf65e3ab4e5c801f44dec03d753d3cf0da8cf42ef274",
+    "repository_sha256": "28dcbb81e521b6fe5ac3bf65e3ab4e5c801f44dec03d753d3cf0da8cf42ef274",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/capnew.php",
+    "deployed_sha256": "5d0bd0c1a294088efe54361c7cc7341add6114a5e80ce22c21b24902ddcf35d7",
+    "repository_sha256": "5d0bd0c1a294088efe54361c7cc7341add6114a5e80ce22c21b24902ddcf35d7",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/reject_reasons.php",
+    "deployed_sha256": "c607e692c23324925b44232252b94edb099baa7e4bc87062090081bb7fe05e3d",
+    "repository_sha256": "c607e692c23324925b44232252b94edb099baa7e4bc87062090081bb7fe05e3d",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/prohibited.php",
+    "deployed_sha256": "c95cfca2dad6fa8355f774e04065cb6773c3de5c204f8cf501c403cec5de3502",
+    "repository_sha256": "c95cfca2dad6fa8355f774e04065cb6773c3de5c204f8cf501c403cec5de3502",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/code97.php",
+    "deployed_sha256": "e1226d72dfa3dbb64b30442ae4dc0a05e1b8ed8bd562fdef7ff2aa2c6a33991e",
+    "repository_sha256": "e1226d72dfa3dbb64b30442ae4dc0a05e1b8ed8bd562fdef7ff2aa2c6a33991e",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/entities.php",
+    "deployed_sha256": "a476db3589a889b32ad0314880a1faf3ea8dfcc85fb8b615cd4432eda773723d",
+    "repository_sha256": "a476db3589a889b32ad0314880a1faf3ea8dfcc85fb8b615cd4432eda773723d",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/code99.php",
+    "deployed_sha256": "71d844b71068b47f64a66661cfce6ee44686556a127b2cbd8abff9e372028013",
+    "repository_sha256": "71d844b71068b47f64a66661cfce6ee44686556a127b2cbd8abff9e372028013",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/index.php",
+    "deployed_sha256": "58bb43a19709d8ac4cb5e24cfcaa0c00e3d06532b4949cb53181016370d14891",
+    "repository_sha256": "58bb43a19709d8ac4cb5e24cfcaa0c00e3d06532b4949cb53181016370d14891",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/code98.php",
+    "deployed_sha256": "faa5aa17025ef26682eaf9053e3ed5d5c58d535f7af134bae93390bebca6b251",
+    "repository_sha256": "faa5aa17025ef26682eaf9053e3ed5d5c58d535f7af134bae93390bebca6b251",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/PrivacyPolicy.php",
+    "deployed_sha256": "7dfa0728faeea07474ed654ce265f9defa4881a3ae47d2bd9db4c061c9045a70",
+    "repository_sha256": "7dfa0728faeea07474ed654ce265f9defa4881a3ae47d2bd9db4c061c9045a70",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/select0.php",
+    "deployed_sha256": "74b810a6b627cbfeaeb51fac89d42157c4d5df9d6afca68ba544cb6dda4719f2",
+    "repository_sha256": "74b810a6b627cbfeaeb51fac89d42157c4d5df9d6afca68ba544cb6dda4719f2",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/policy.php",
+    "deployed_sha256": "9fabcfc386e8c1fbccbb2f7f0679fc1e25ec1e7b465ccea9d5de4709c24a6341",
+    "repository_sha256": "9fabcfc386e8c1fbccbb2f7f0679fc1e25ec1e7b465ccea9d5de4709c24a6341",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/contact.php",
+    "deployed_sha256": "a3dc0ffc3c9db9931247e1e63be4361470cc4e8bc99fd9289078bd9dedb80e5c",
+    "repository_sha256": "a3dc0ffc3c9db9931247e1e63be4361470cc4e8bc99fd9289078bd9dedb80e5c",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/newsseo.php",
+    "deployed_sha256": "92e1cc9b9655810f85c3370a9b04c2196e68e7e8a70b58335fc1f1cd263499ef",
+    "repository_sha256": "92e1cc9b9655810f85c3370a9b04c2196e68e7e8a70b58335fc1f1cd263499ef",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/schema.php",
+    "deployed_sha256": "b74ae295839928a2fd97c3a4a995af79d3aff884362c5c671489cbdb33301cbc",
+    "repository_sha256": "b74ae295839928a2fd97c3a4a995af79d3aff884362c5c671489cbdb33301cbc",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/allowed.php",
+    "deployed_sha256": "77d5e79d3f0f81addf8b15a113e9acb7725b324b3d8bbcc0401e9e27dad5ca29",
+    "repository_sha256": "77d5e79d3f0f81addf8b15a113e9acb7725b324b3d8bbcc0401e9e27dad5ca29",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/bloglist.php",
+    "deployed_sha256": "e257794ac1df6b28493140dfff4789afd0eeeb09ba15c2b4eb9b4c0924d761fd",
+    "repository_sha256": "e257794ac1df6b28493140dfff4789afd0eeeb09ba15c2b4eb9b4c0924d761fd",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/industry.php",
+    "deployed_sha256": "9967244a930613e300650988e205f2a98748c9d13a9c4388fad373597952f4e7",
+    "repository_sha256": "9967244a930613e300650988e205f2a98748c9d13a9c4388fad373597952f4e7",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/InfoPrivacyPolicy.php",
+    "deployed_sha256": "c9f82b4a66b1828c0e6b1f679e917d0853389b883cb4820358a3c340670befc2",
+    "repository_sha256": "c9f82b4a66b1828c0e6b1f679e917d0853389b883cb4820358a3c340670befc2",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/js/tinymce/upload.php",
+    "deployed_sha256": "24b8e6941fe1b9fa86a73c2acd81a9b803c9ccd94beb8244958b4e16113edd8b",
+    "repository_sha256": "24b8e6941fe1b9fa86a73c2acd81a9b803c9ccd94beb8244958b4e16113edd8b",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/js/tinymce/getfile.php",
+    "deployed_sha256": "5d1bf21d957b85a8d4cf585c8f3de9d0cbab1be6ba108fcd03c9e890d38b463d",
+    "repository_sha256": "5d1bf21d957b85a8d4cf585c8f3de9d0cbab1be6ba108fcd03c9e890d38b463d",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/Response.php",
+    "deployed_sha256": "6378390ab0aedbcffedd826a4ef7ffef71ef715e8c6c31851d39356198f8e8ea",
+    "repository_sha256": "6378390ab0aedbcffedd826a4ef7ffef71ef715e8c6c31851d39356198f8e8ea",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/product.php",
+    "deployed_sha256": "2a0782f731f9b05499495ab45cb5019912bb466f5ecd72299f499c270aa4b350",
+    "repository_sha256": "2a0782f731f9b05499495ab45cb5019912bb466f5ecd72299f499c270aa4b350",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/config.php",
+    "deployed_sha256": "cd485cbf3d2b2701b36156a39d3f92969fa4e770349f0f01ad0ef2a736c97840",
+    "repository_sha256": "6a5b1c6d6800f6843a752fa6b9a0f86c3a107762fe9de657c4de88427266e129",
+    "redacted": true
+  },
+  {
+    "path": "middleware/source/adm/config/menu1.php",
+    "deployed_sha256": "c188686e69acbb64b6e84455d11e30d30fdfdc2a1c54d9b29e73e6ae817da2a0",
+    "repository_sha256": "c188686e69acbb64b6e84455d11e30d30fdfdc2a1c54d9b29e73e6ae817da2a0",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/did.php",
+    "deployed_sha256": "5f9335591940b88a0c1da9efd3541781c13898df741d3f5518461d56779e6433",
+    "repository_sha256": "5f9335591940b88a0c1da9efd3541781c13898df741d3f5518461d56779e6433",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/csp_relaxed.php",
+    "deployed_sha256": "98b7ddef73db725730f5daa4c6c6b5702c91655e299d0c626698530ddf637fa3",
+    "repository_sha256": "98b7ddef73db725730f5daa4c6c6b5702c91655e299d0c626698530ddf637fa3",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/getform.php",
+    "deployed_sha256": "bb6d8a5f9cdc66d1f222d1eb4275a6e76e45c9d424c572fc9dc4a482ab168dc9",
+    "repository_sha256": "bb6d8a5f9cdc66d1f222d1eb4275a6e76e45c9d424c572fc9dc4a482ab168dc9",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/csp_strict.php",
+    "deployed_sha256": "7c653a7b0ef10d40fd7801ee9807d20511986a475cc7624655808f80469f7220",
+    "repository_sha256": "7c653a7b0ef10d40fd7801ee9807d20511986a475cc7624655808f80469f7220",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/checkip.php",
+    "deployed_sha256": "93c9c11ed3cbaa1df9f0d43933d92c8c6fcda24947ac08c492525511fb097783",
+    "repository_sha256": "93c9c11ed3cbaa1df9f0d43933d92c8c6fcda24947ac08c492525511fb097783",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/TokenAuth.php",
+    "deployed_sha256": "0e87a6ce48fa0cb76c783faf77bacd7c799c36dbd61a788239a05338ace9f222",
+    "repository_sha256": "0e87a6ce48fa0cb76c783faf77bacd7c799c36dbd61a788239a05338ace9f222",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/menu.php",
+    "deployed_sha256": "6f4c49d6a6b13bfa4d2dd75bb24bdd119ee1a531607d54765e6ade24ab1f8bc3",
+    "repository_sha256": "d8cc04d5262c1cb114c707e3a4d8126efba809aa8812762f515e350e285df072",
+    "redacted": true
+  },
+  {
+    "path": "middleware/source/adm/config/getformf.php",
+    "deployed_sha256": "85fa8ae22e34616661110bee0b37140daab075badaca24a773fa97b419ca6d95",
+    "repository_sha256": "85fa8ae22e34616661110bee0b37140daab075badaca24a773fa97b419ca6d95",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/menuuser.php",
+    "deployed_sha256": "450527820c7fd41ec47a0c03dd977e3738ad280fd92eefb63395b6b7d22f94fe",
+    "repository_sha256": "4223d3e722e19bb845c6d74ab9b21c486a26169af9166bdf71500de90d9ac6d3",
+    "redacted": true
+  },
+  {
+    "path": "middleware/source/adm/config/getformin.php",
+    "deployed_sha256": "c77a08b7d4ba225307fe8ad202423cdd247cda267e098b246627f4e783563045",
+    "repository_sha256": "c77a08b7d4ba225307fe8ad202423cdd247cda267e098b246627f4e783563045",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/SMS.php",
+    "deployed_sha256": "7074c5f431731dab3e89de5fa459c68b8c119c65958f0e38bd75dddc733c1407",
+    "repository_sha256": "7074c5f431731dab3e89de5fa459c68b8c119c65958f0e38bd75dddc733c1407",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/getformfp.php",
+    "deployed_sha256": "f677365b827ba41b3cac5e41dd44c4d0ebd5824ef520d0a9edd00d7ddb12965b",
+    "repository_sha256": "f677365b827ba41b3cac5e41dd44c4d0ebd5824ef520d0a9edd00d7ddb12965b",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/createimg.php",
+    "deployed_sha256": "ab55f667c9cb3c809d643f165d4e756f61b5950b7824638b957bb37ad9d31c08",
+    "repository_sha256": "ab55f667c9cb3c809d643f165d4e756f61b5950b7824638b957bb37ad9d31c08",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/adm/config/share.php",
+    "deployed_sha256": "891b717ef5818171b84bcae0b0fd0daf6ce50c649abf841cd31438d4545e1df2",
+    "repository_sha256": "358d6333330b976a7b1c3c952dcd8fcb1d7ef42624a7a7fb0a2b91653ab87762",
+    "redacted": true
+  },
+  {
+    "path": "middleware/source/adm/config/JwtValidator.php",
+    "deployed_sha256": "cfbc42a8c872cb77b333c3a65bf8b5b78ef104daf6113e3c1822c2c5a2f1be03",
+    "repository_sha256": "cfbc42a8c872cb77b333c3a65bf8b5b78ef104daf6113e3c1822c2c5a2f1be03",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/schema/index.php",
+    "deployed_sha256": "3bf2669b6cd892d9204a565eb2c891a87f8d83a3c78b4c31512ee78561c6e4e9",
+    "repository_sha256": "3bf2669b6cd892d9204a565eb2c891a87f8d83a3c78b4c31512ee78561c6e4e9",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/schema/.htaccess",
+    "deployed_sha256": "df828bc4157e389dffea09b9c5e8c2ba12b320756a8e7962277ca47e4124c7ef",
+    "repository_sha256": "df828bc4157e389dffea09b9c5e8c2ba12b320756a8e7962277ca47e4124c7ef",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/inblocks/inputblock.php",
+    "deployed_sha256": "c5a5000a1f4bbfd6af0994e27df81917d79f8dd9dbe8059446cfc5178260b5d7",
+    "repository_sha256": "c5a5000a1f4bbfd6af0994e27df81917d79f8dd9dbe8059446cfc5178260b5d7",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/dataset/index.php",
+    "deployed_sha256": "f9430d182f925d512357e788ecb73b0ffcc813c35be81cd49888ba4e3d1e9733",
+    "repository_sha256": "f9430d182f925d512357e788ecb73b0ffcc813c35be81cd49888ba4e3d1e9733",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/dataset/.htaccess",
+    "deployed_sha256": "df828bc4157e389dffea09b9c5e8c2ba12b320756a8e7962277ca47e4124c7ef",
+    "repository_sha256": "df828bc4157e389dffea09b9c5e8c2ba12b320756a8e7962277ca47e4124c7ef",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/clearing/log.php",
+    "deployed_sha256": "8e7f83d952c9fa33423a248c3b3b3628ce71085cba18695a30b6b1da44424185",
+    "repository_sha256": "8e7f83d952c9fa33423a248c3b3b3628ce71085cba18695a30b6b1da44424185",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/clearing/.htaccess",
+    "deployed_sha256": "fdfd487862c14c8b3bb4d8180944b95939e5323af0a518b259981eadf1ebc46c",
+    "repository_sha256": "fdfd487862c14c8b3bb4d8180944b95939e5323af0a518b259981eadf1ebc46c",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/transaction/index.php",
+    "deployed_sha256": "6563b8ef8730151d0196519280b0d8c45c2aa2f2428e0c3a8bd8c054f4180f36",
+    "repository_sha256": "6563b8ef8730151d0196519280b0d8c45c2aa2f2428e0c3a8bd8c054f4180f36",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/transaction/.htaccess",
+    "deployed_sha256": "521f5e4bde0fa694e731133b987adb8281210c13ff419fddf9658f371e17204f",
+    "repository_sha256": "521f5e4bde0fa694e731133b987adb8281210c13ff419fddf9658f371e17204f",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/dataset/index.php",
+    "deployed_sha256": "5143fa601d8aa0af2cb949d3f9cadfa25036314fbc122a2720d5193b56b675ac",
+    "repository_sha256": "5143fa601d8aa0af2cb949d3f9cadfa25036314fbc122a2720d5193b56b675ac",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/dataset/.htaccess",
+    "deployed_sha256": "d1ad1a667ecee5a5d02c30a3f5ba34404f785ae509081660395af9f9508ae6d1",
+    "repository_sha256": "d1ad1a667ecee5a5d02c30a3f5ba34404f785ae509081660395af9f9508ae6d1",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/agreement/index.php",
+    "deployed_sha256": "b06c3133a603f1d59a7382042c9c33b0f6854c582c603b695455e18803987107",
+    "repository_sha256": "b06c3133a603f1d59a7382042c9c33b0f6854c582c603b695455e18803987107",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/audit/agreement/.htaccess",
+    "deployed_sha256": "e2db4c478dd548bc36ed770ca334d4a021204ae14c08f675b8502e6000a26dfe",
+    "repository_sha256": "e2db4c478dd548bc36ed770ca334d4a021204ae14c08f675b8502e6000a26dfe",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/agreement/index.php",
+    "deployed_sha256": "c199cf12d1403705f806415d33c5260d0017549b446c5fbe822ec1569842f00c",
+    "repository_sha256": "c199cf12d1403705f806415d33c5260d0017549b446c5fbe822ec1569842f00c",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/agreement/.htaccess",
+    "deployed_sha256": "9274f60e36622078d029a626b6af5fb1cab7baebdaabb7251bd2c8d32a35e937",
+    "repository_sha256": "9274f60e36622078d029a626b6af5fb1cab7baebdaabb7251bd2c8d32a35e937",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/auth/token.php",
+    "deployed_sha256": "9b7515188613bd315bc4569b654a4c3763a273aa87768813a179686d97128a10",
+    "repository_sha256": "9b7515188613bd315bc4569b654a4c3763a273aa87768813a179686d97128a10",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/auth/contract_token.php",
+    "deployed_sha256": "dbba3d405f7911728bbf1222c05f3df3aa82cbc19d5296911156bb45d5f12f9d",
+    "repository_sha256": "dbba3d405f7911728bbf1222c05f3df3aa82cbc19d5296911156bb45d5f12f9d",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/auth/.htaccess",
+    "deployed_sha256": "882f18d9a06c5cb6a0f108a7ad09c0ac5e73acbb88f65a56e2bc07772e832f53",
+    "repository_sha256": "882f18d9a06c5cb6a0f108a7ad09c0ac5e73acbb88f65a56e2bc07772e832f53",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/auth/verify.php",
+    "deployed_sha256": "127d39be41995977cbe0e989c2f325daff1c4dda94b00ebe0914f2b4f4b8f678",
+    "repository_sha256": "127d39be41995977cbe0e989c2f325daff1c4dda94b00ebe0914f2b4f4b8f678",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/css/.htaccess",
+    "deployed_sha256": "ead150dc4354acac48501afbab5a9524ce2e4c991635444bb9926bced44eb635",
+    "repository_sha256": "ead150dc4354acac48501afbab5a9524ce2e4c991635444bb9926bced44eb635",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/integration/index.php",
+    "deployed_sha256": "04ceda25b5926c91a8953d1b535aabdbf05d0a3ec38842ece8bc4e65e3219d30",
+    "repository_sha256": "04ceda25b5926c91a8953d1b535aabdbf05d0a3ec38842ece8bc4e65e3219d30",
+    "redacted": false
+  },
+  {
+    "path": "middleware/source/integration/metadata.php",
+    "deployed_sha256": "ddc49ce8106cc7d9ca9674d898f1ec2eda5f0e228ab2c109aa78b310bbd9ae36",
+    "repository_sha256": "ddc49ce8106cc7d9ca9674d898f1ec2eda5f0e228ab2c109aa78b310bbd9ae36",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-edc-dataplane.service",
+    "deployed_sha256": "2f40bb366fc83f66b4e9ecd91775462e9efb35324c5d88b49011377d8dc3609b",
+    "repository_sha256": "2f40bb366fc83f66b4e9ecd91775462e9efb35324c5d88b49011377d8dc3609b",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-edc-consumer.service",
+    "deployed_sha256": "81765f7f118842a5408d255cfc741c159a0b2d711f8aafbe9ee7eff36239eeb6",
+    "repository_sha256": "81765f7f118842a5408d255cfc741c159a0b2d711f8aafbe9ee7eff36239eeb6",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-edc-provider.service",
+    "deployed_sha256": "ce4129c9630120909824fa2eba3a094a266278df4b5424056af9a2beb5ddef52",
+    "repository_sha256": "ce4129c9630120909824fa2eba3a094a266278df4b5424056af9a2beb5ddef52",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-demo-status.service",
+    "deployed_sha256": "a511f71fc7da8e012a74af6be6fdd1f554f7008356ef0eda4cd7b1dcbecce86e",
+    "repository_sha256": "a511f71fc7da8e012a74af6be6fdd1f554f7008356ef0eda4cd7b1dcbecce86e",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-role-workbench.service",
+    "deployed_sha256": "17462a42f2ce53c7b1147b286d21d140b622bacf509fcd59bb7d55e5ef403936",
+    "repository_sha256": "17462a42f2ce53c7b1147b286d21d140b622bacf509fcd59bb7d55e5ef403936",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-consumer-gateway.service",
+    "deployed_sha256": "736ea1eea52a2d22dcb46e09e2a172a492bd2966608534184e01688f24455e24",
+    "repository_sha256": "736ea1eea52a2d22dcb46e09e2a172a492bd2966608534184e01688f24455e24",
+    "redacted": false
+  },
+  {
+    "path": "deploy/systemd/tms-role-workbench.service.d/role-auth.conf",
+    "deployed_sha256": "33576142f6423b7cf4dfb4d3f17e36c1e7ed8da9b17da461db986831e187b978",
+    "repository_sha256": "33576142f6423b7cf4dfb4d3f17e36c1e7ed8da9b17da461db986831e187b978",
+    "redacted": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "mode": "tms_http",
+  "url": "http://www.1968.com.tw/TMSEventService/TrafficIncident.ashx?type=json",
+  "allow_http": true,
+  "timeout_seconds": 35,
+  "auth": {
+    "type": "cookie",
+    "file": "tms-cookie.txt"
+  }
+}
