@@ -1,0 +1,11 @@
+Read-only verification during repository export, 2026-12-07.
+Four PHP entry points match the files actually running in the container.
+Five platform/gateway/EDC services remain active. No service restart or deployment performed.
+
+[{"path": "/tmp/consumer-admin.php", "host_matches_container": true}, {"path": "/tmp/metadata.php", "host_matches_container": true}, {"path": "/var/www/html/integration/index.php", "host_matches_container": true}, {"path": "/var/www/html/integration/metadata.php", "host_matches_container": true}]
+active
+active
+active
+active
+active
+
